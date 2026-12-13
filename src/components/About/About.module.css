@@ -24,7 +24,8 @@
 }
 
 .aboutContentMinInfo {
-  color: rgba(255, 255, 255, 0.4);
+  color: var(--txt-clr);
+  opacity: 0.5;
 }
 
 .aboutContentLinkSupport {
@@ -80,7 +81,7 @@
   left: 0;
   width: 100%;
   height: 50%;
-  background-color: #0d121e;
+  background-color: var(--panel-clr-main);
 }
 
 .objFFrameTop {
