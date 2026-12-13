@@ -47,6 +47,23 @@
   text-align: center;
   background-color: var(--accent-clr);
   width: fit-content;
+  box-shadow: none;
+  filter: none;
+  transition:
+    filter var(--short-time),
+    transform var(--medium-time),
+    box-shadow var(--medium-time);
+}
+
+.devButton:hover {
+  transform: translateY(-0.1rem);
+  filter: brightness(120%);
+  box-shadow: var(--shadow-glow);
+
+  transition:
+    filter var(--short-time),
+    transform var(--short-time),
+    box-shadow var(--short-time);
 }
 
 .footerTextContainer {

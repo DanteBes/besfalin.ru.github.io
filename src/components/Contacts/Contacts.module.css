@@ -1,22 +1,74 @@
-.previewContacts {
-  width: 100%;
+.contacts {
   display: flex;
+  width: 100%;
   border-radius: var(--radius-sm);
-  justify-content: center;
-  background-color: var(--panel-clr);
+  background-color: var(--panel-clr-main);
+  max-width: var(--container-max);
+  margin: 0 auto;
 }
 
-.previewContactTitle {
-  font-size: var(--text-3xl);
+.content {
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  width: 100%;
+  max-width: var(--container-max);
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+}
+
+.title {
+  padding: var(--space-4);
+  font-size: var(--text-2xl);
   font-weight: 800;
 }
 
-.previewContactSubTitle {
-  font-size: var(--text-xl);
-  font-weight: 700;
-  color: var(--accent-clr);
+.cards {
+  --min-width-card: calc(var(--article-max) / 4);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(var(--min-width-card), 1fr));
+  padding: var(--space-2);
+  gap: var(--space-2);
+  max-width: var(--article-max);
+  width: 100%;
+  margin: auto;
 }
 
-.contactsText {
-  color: rgba(255, 255, 255, 0.5);
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--space-12);
+  border-radius: var(--radius-md);
+
+  background: var(--accent-clr);
+  color: var(--bg-clr);
+
+  cursor: pointer;
+
+  box-shadow: none;
+
+  filter: none;
+
+  transition:
+    filter var(--short-time),
+    transform var(--medium-time),
+    box-shadow var(--medium-time);
+}
+
+.icon {
+  font-size: var(--text-3xl);
+}
+
+.card:hover {
+  transform: translateY(-0.1rem);
+  filter: brightness(120%);
+  box-shadow: var(--shadow-glow);
+
+  transition:
+    filter var(--short-time),
+    transform var(--short-time),
+    box-shadow var(--short-time);
 }

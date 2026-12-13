@@ -37,12 +37,23 @@
   color: var(--bg-clr);
   text-align: center;
   background-color: var(--accent-clr);
-  transition: 0.3s;
+  box-shadow: none;
+  filter: none;
   cursor: pointer;
+  transition:
+    filter var(--short-time),
+    transform var(--medium-time),
+    box-shadow var(--medium-time);
 
   &:hover {
-    color: var(--accent-clr);
-    background-color: var(--bg-clr);
+    transform: translateY(-0.1rem);
+    filter: brightness(120%);
+    box-shadow: var(--shadow-glow);
+
+    transition:
+      filter var(--short-time),
+      transform var(--short-time),
+      box-shadow var(--short-time);
   }
 }
 
@@ -158,6 +169,7 @@
 
 .textBlockBtn {
   margin: auto 0;
+  cursor: pointer;
   transition: 0.3s;
 }
 

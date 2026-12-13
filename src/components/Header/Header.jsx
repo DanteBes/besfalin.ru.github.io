@@ -2,7 +2,7 @@ import styles from './Header.module.css'
 import alfaava from '../../assets/AlfaAva.png'
 import { IoLanguage } from 'react-icons/io5'
 import { FaMoon } from 'react-icons/fa'
-import { CiMenuBurger } from 'react-icons/ci'
+import { GiHamburgerMenu } from 'react-icons/gi'
 import { GoChevronLeft } from 'react-icons/go'
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
@@ -87,7 +87,7 @@ function Header() {
               </li>
             </ul>
           </div>
-          <CiMenuBurger onClick={handleOpenMenu} className={styles.headerBurger} />
+          <GiHamburgerMenu onClick={handleOpenMenu} className={styles.headerBurger} />
         </div>
       </header>
       {/* Меню рендерим вне header, чтобы его fixed-позиционирование и z-index
