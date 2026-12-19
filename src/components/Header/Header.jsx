@@ -50,22 +50,22 @@ function Header() {
           <div className={styles.boxlink}>
             <ul className={styles.listlink}>
               <li className={styles.objlink}>
-                <a className={styles.link} href="/about">
+                <a className={styles.link} href="/about" title="">
                   Обо мне
                 </a>
               </li>
               <li className={styles.objlink}>
-                <a className={styles.link} href="/contacts">
+                <a className={styles.link} href="/contacts" title="">
                   Контакты
                 </a>
               </li>
               <li className={styles.objlink}>
-                <a className={styles.link} href="/projects">
+                <a className={styles.link} href="/projects" title="">
                   Проекты
                 </a>
               </li>
               <li className={styles.objlink}>
-                <a className={styles.link} href="/posts">
+                <a className={styles.link} href="/posts" title="">
                   Посты
                 </a>
               </li>
