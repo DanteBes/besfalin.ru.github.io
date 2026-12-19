@@ -16,6 +16,6 @@ export default defineConfig(({ command }) => ({
       }),
   ],
   server: {
-    allowedHosts: ['dev5173.besfalin.ru'],
+    allowedHosts: ['dev5173.besfalin.ru', 'dev5173.art0tod.com'],
   },
 }))

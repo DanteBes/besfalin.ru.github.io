@@ -356,7 +356,7 @@ function DMmodalWindow({ closeModal }) {
   return (
     <main className={styles.modalMain}>
       <div className={styles.modalContainer}>
-        <h2 className={styles.modalTitle}>text text</h2>
+        <h2 className={styles.modalTitle}>Для разработчиков</h2>
         <p className={styles.modalText}>
           text text text text text text text text text text text text text text text text text text
           text text text
