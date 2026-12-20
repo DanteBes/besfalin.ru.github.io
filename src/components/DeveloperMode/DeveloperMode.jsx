@@ -358,8 +358,12 @@ function DMmodalWindow({ closeModal }) {
       <div className={styles.modalContainer}>
         <h2 className={styles.modalTitle}>Для разработчиков</h2>
         <p className={styles.modalText}>
-          text text text text text text text text text text text text text text text text text text
-          text text text
+          <span className={styles.modalTextSpan}>Для особо любопытных!</span> Уважаемый
+          пользователь, если ты сюда попал, значит очень заинтересовался моим сайтом. Так вот, что
+          это за страница? Это мой собственный color picker (колор пикер). Многие спросят: а зачем?
+          Ответ простой — хочу, чтобы мой сайт хоть как-нибудь выделялся среди всех сайтов-визиток,
+          был востребован и использовался, ну и попадался в поисковой выдаче. Разрешаю поугарать над
+          темой сайта и показать разработчику. Вместе посмеемся)
         </p>
         <button className={styles.modalClose} onClick={closeModal}>
           Понятно
