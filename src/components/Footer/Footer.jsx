@@ -15,6 +15,7 @@ function Footer() {
           <li className={styles.footerObject}>
             <a className={styles.footerLink}>
               <FaGithub />
+              @DanteBes
             </a>
           </li>
           <li className={styles.footerObject}>
