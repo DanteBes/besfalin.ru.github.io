@@ -119,9 +119,11 @@
   padding: var(--space-1) var(--space-4);
 }
 
-.linkSetting {
+.btnSetting {
+  border: none;
   padding: var(--space-2);
   font-size: var(--text-lg);
+  background: none;
   transition:
     color 0.3s,
     filter 0.3s;
@@ -134,7 +136,7 @@
   cursor: pointer;
 }
 
-.linkSetting:hover {
+.btnSetting:hover {
   cursor: pointer;
   filter: drop-shadow(var(--shadow-glow));
   color: var(--accent-clr);

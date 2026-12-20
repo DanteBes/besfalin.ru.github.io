@@ -90,13 +90,13 @@ function Header() {
           <div className={styles.blockBtns}>
             <ul className={styles.listSettings}>
               <li className={styles.linkSettings}>
-                <a className={styles.linkSetting}>
+                <button className={styles.btnSetting}>
                   <IoLanguage />
-                </a>
-                <a className={styles.linkSetting}>
+                </button>
+                <button className={styles.btnSetting}>
                   {/*<CgDarkMode />*/}
                   <FaMoon />
-                </a>
+                </button>
                 {/*<a className={}>
             <CgFormatJustify />
             </a>*/}
