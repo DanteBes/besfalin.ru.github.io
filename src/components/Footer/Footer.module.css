@@ -18,6 +18,20 @@
   flex-wrap: wrap;
 }
 
+.footerDevList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border: 1px dashed var(--accent-clr);
+}
+
+.footerDevListTitle {
+  color: var(--accent-clr);
+  font-size: var(--text-xl);
+  font-weight: 800;
+}
+
 .footerList {
   display: flex;
   flex-direction: column;

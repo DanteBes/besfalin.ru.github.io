@@ -11,20 +11,32 @@ function Footer() {
             Для разрабов
           </a>
         </div>
-        <ul className={styles.footerList}>
-          <li className={styles.footerObject}>
-            <a href="https://github.com/DanteBes" className={styles.footerLink}>
-              <FaGithub />
-              @DanteBes
-            </a>
-          </li>
-          <li className={styles.footerObject}>
-            <a href="https://github.com/art0tod" className={styles.footerLink}>
-              <FaGithub />
-              @art0tod
-            </a>
-          </li>
-        </ul>
+
+        <div className={styles.footerDevList}>
+          <h2 className={styles.footerDevListTitle}>Разработчики</h2>
+          <ul className={styles.footerList}>
+            <li className={styles.footerObject}>
+              <a
+                href="https://github.com/DanteBes"
+                title="Вас перенаправит на страницу: https://github.com/DanteBes"
+                className={styles.footerLink}
+              >
+                <FaGithub />
+                @DanteBes
+              </a>
+            </li>
+            <li className={styles.footerObject}>
+              <a
+                href="https://github.com/art0tod"
+                title="https://github.com/art0tod"
+                className={styles.footerLink}
+              >
+                <FaGithub />
+                @art0tod
+              </a>
+            </li>
+          </ul>
+        </div>
       </div>
     </footer>
   )
