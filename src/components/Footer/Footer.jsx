@@ -13,14 +13,15 @@ function Footer() {
         </div>
         <ul className={styles.footerList}>
           <li className={styles.footerObject}>
-            <a className={styles.footerLink}>
+            <a href="https://github.com/DanteBes" className={styles.footerLink}>
               <FaGithub />
               @DanteBes
             </a>
           </li>
           <li className={styles.footerObject}>
-            <a className={styles.footerLinkFrend}>
+            <a href="https://github.com/art0tod" className={styles.footerLink}>
               <FaGithub />
+              @art0tod
             </a>
           </li>
         </ul>
