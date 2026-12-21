@@ -18,6 +18,7 @@ function Footer() {
             <li className={styles.footerObject}>
               <a
                 href="https://github.com/DanteBes"
+                target="_blank"
                 title="Вас перенаправит на страницу: https://github.com/DanteBes"
                 className={styles.footerLink}
               >
@@ -28,6 +29,7 @@ function Footer() {
             <li className={styles.footerObject}>
               <a
                 href="https://github.com/art0tod"
+                target="_blank"
                 title="https://github.com/art0tod"
                 className={styles.footerLink}
               >
