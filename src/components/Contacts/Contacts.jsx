@@ -10,31 +10,55 @@ function Contacts() {
         <h1 className={styles.title}>Контакты</h1>
         <ul className={styles.cards}>
           <li className={styles.cardsItem}>
-            <a href="https://github.com/DanteBes" className={styles.card}>
+            <a
+              href="https://github.com/DanteBes"
+              title="Вас перенаправит на страницу: "
+              target="_blank"
+              className={styles.card}
+            >
               <FaGithub className={styles.icon} />
               <span>@DanteBes</span>
             </a>
           </li>
           <li className={styles.cardsItem}>
-            <a href="https://github.com/DanteBes" className={styles.card}>
+            <a
+              href="https://github.com/DanteBes"
+              title="Вас перенаправит на страницу: "
+              className={styles.card}
+            >
               <FaYoutube className={styles.icon} />
               <span>@DanteBes</span>
             </a>
           </li>
           <li className={styles.cardsItem}>
-            <a href="https://github.com/DanteBes" className={styles.card}>
+            <a
+              href="https://github.com/DanteBes"
+              title="Вас перенаправит на страницу: "
+              target="_blank"
+              className={styles.card}
+            >
               <FaTelegram className={styles.icon} />
               <span>@DanteBes</span>
             </a>
           </li>
           <li className={styles.cardsItem}>
-            <a href="https://github.com/DanteBes" className={styles.card}>
+            <a
+              href="https://github.com/DanteBes"
+              title="Вас перенаправит на страницу: "
+              target="_blank"
+              className={styles.card}
+            >
               <FaVk className={styles.icon} />
               <span>@DanteBes</span>
             </a>
           </li>
           <li className={styles.cardsItem}>
-            <a href="https://band.link/X6F1Z" className={styles.card}>
+            <a
+              href="https://band.link/X6F1Z"
+              title="Вас перенаправит на страницу: "
+              target="_blank"
+              className={styles.card}
+            >
               <BLicon className={styles.icon} />
               <span>@DanteBes</span>
             </a>
