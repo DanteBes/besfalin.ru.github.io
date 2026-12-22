@@ -34,34 +34,46 @@ function Contacts() {
           </li>
           <li className={styles.cardsItem}>
             <a
-              href="https://github.com/DanteBes"
-              title="Вас перенаправит на страницу: "
+              href="https://youtube.com/@dantebesfalin"
+              title="Вас перенаправит на страницу: https://youtube.com/@dantebesfalin"
               className={styles.card}
             >
               <FaYoutube className={styles.icon} />
-              <span>@DanteBes</span>
+              <span>@DanteBesfalin</span>
             </a>
           </li>
           <li className={styles.cardsItem}>
             <a
-              href="https://github.com/DanteBes"
-              title="Вас перенаправит на страницу: "
+              href="https://t.me/dantebesfalin"
+              title="Вас перенаправит на страницу: https://t.me/dantebesfalin"
               target="_blank"
               className={styles.card}
             >
               <FaTelegram className={styles.icon} />
-              <span>@DanteBes</span>
+              <span>@dantebesfalin</span>
             </a>
           </li>
           <li className={styles.cardsItem}>
             <a
-              href="https://github.com/DanteBes"
+              href="https://vk.ru/besfalin_yt"
               title="Вас перенаправит на страницу: "
               target="_blank"
               className={styles.card}
             >
               <FaVk className={styles.icon} />
-              <span>@DanteBes</span>
+              <span>@besfalin_yt</span>
+            </a>
+          </li>
+
+          <li className={styles.cardsItem}>
+            <a
+              href="https://vk.ru/dantebesfalin"
+              title="Вас перенаправит на страницу: "
+              target="_blank"
+              className={styles.card}
+            >
+              <FaVk className={styles.icon} />
+              <span>@dantebesfalin</span>
             </a>
           </li>
         </ul>
