@@ -11,6 +11,18 @@ function Contacts() {
         <ul className={styles.cards}>
           <li className={styles.cardsItem}>
             <a
+              href="https://band.link/X6F1Z"
+              title="Вас перенаправит на страницу: https://band.link/X6F1Z"
+              target="_blank"
+              className={styles.card}
+            >
+              <BLicon className={styles.icon} />
+              <span>BandLink</span>
+            </a>
+          </li>
+
+          <li className={styles.cardsItem}>
+            <a
               href="https://github.com/DanteBes"
               title="Вас перенаправит на страницу: "
               target="_blank"
@@ -49,17 +61,6 @@ function Contacts() {
               className={styles.card}
             >
               <FaVk className={styles.icon} />
-              <span>@DanteBes</span>
-            </a>
-          </li>
-          <li className={styles.cardsItem}>
-            <a
-              href="https://band.link/X6F1Z"
-              title="Вас перенаправит на страницу: "
-              target="_blank"
-              className={styles.card}
-            >
-              <BLicon className={styles.icon} />
               <span>@DanteBes</span>
             </a>
           </li>
