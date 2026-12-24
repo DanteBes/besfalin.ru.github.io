@@ -50,8 +50,8 @@ function About() {
                 адаптироваться к моим нуждам и предложили специализированную школу для детей с
                 особенностями развития.
               </p>
-              <h2 className={styles.subheader} id={'subheader1'}>
-                Подзаголовок 1
+              <h2 className={styles.subheader} id={'school'}>
+                Проживание и школа
               </h2>
               <p className={styles.contentWrapperBoxText}>
                 До шести-семи лет я жил в Выборге, а затем родители перевезли меня в
@@ -69,8 +69,8 @@ function About() {
                 После третьего класса, как мне рассказала мама, учительница уволилась, чему я был
                 очень рад.
               </p>
-              <h2 className={styles.subheader} id={'subheader2'}>
-                Подзаголовок 2
+              <h2 className={styles.subheader} id={'operation'}>
+                Оперирование ног
               </h2>
               <p className={styles.contentWrapperBoxText}>
                 Когда мне было 13 или 14 лет, бабушка увидела в новостях информацию о медицинском
@@ -95,8 +95,8 @@ function About() {
                 я продолжил учиться. С момента первой операции под коленками я больше не мог
                 полноценно сгибать ноги и сидеть как все дети.
               </p>
-              <h2 className={styles.subheader} id={'subheader3'}>
-                Подзаголовок 3
+              <h2 className={styles.subheader} id={'nose'}>
+                Управление носом
               </h2>
               <p className={styles.contentWrapperBoxText}>
                 Я научился пользоваться мобильным устройством носом, так как руками вообще не мог
@@ -111,7 +111,7 @@ function About() {
               <h2 className={styles.subheader} id={'subheader4'}>
                 Подзаголовок 4
               </h2>
-              <p className={styles.contentWrapperBoxText}>
+              <p className={styles.contentWrapperBoxText, + " ", + ghostText}>
                 После школы я не знал, чем заняться. В 2019 году моя сестра познакомила меня со
                 своим парнем, программистом. Он предложил мне заняться веб-разработкой. Сначала он
                 меня учил, а потом я стал учиться сам через YouTube. Процесс был трудным, и я много
