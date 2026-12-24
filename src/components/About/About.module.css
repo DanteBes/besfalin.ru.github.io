@@ -138,10 +138,10 @@
 
 .contentWrapperBoxText {
   font-size: var(--text-sm);
+}
 
-  &.ghostText {
-    color: var(--txt-clr / * 2);
-  }
+.ghostText {
+  opacity: 0.5;
 }
 
 .textBlock {
