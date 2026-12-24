@@ -111,7 +111,7 @@ function About() {
               <h2 className={styles.subheader} id={'subheader4'}>
                 Подзаголовок 4
               </h2>
-              <p className={styles.contentWrapperBoxText, + " " + styles.ghostText}>
+              <p className={styles.contentWrapperBoxText + ' ' + styles.ghostText}>
                 После школы я не знал, чем заняться. В 2019 году моя сестра познакомила меня со
                 своим парнем, программистом. Он предложил мне заняться веб-разработкой. Сначала он
                 меня учил, а потом я стал учиться сам через YouTube. Процесс был трудным, и я много
